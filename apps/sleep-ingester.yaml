@@ -22,7 +22,7 @@ spec:
     #    targetRevision per release. The package is public, so no repo credential is needed.
     - repoURL: ghcr.io/teststuffstash/charts
       chart: sleep-ingester
-      targetRevision: 2026.11.27-g5cd997278d6e
+      targetRevision: 2026.12.2-g2df33a0d5950
       helm:
         valueFiles:
           - $values/values/sleep-ingester.yaml
