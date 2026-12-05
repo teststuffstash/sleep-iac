@@ -25,7 +25,7 @@ spec:
       automountServiceAccountToken: false
       containers:
         - name: ansible
-          image: alpine/ansible:2.20.0@sha256:0a4a5b8808ed81a386d0acb04743de9c377a01cfb27580c54b1c8ee79da57e96  # renovate: pin digest
+          image: alpine/ansible:2.21.0@sha256:18113340aa1a97b0d45d711377ca59c2677e1ca966d9fc8b24ed8e8fcddec21b  # renovate: pin digest
           command: ["/bin/sh", "-ceu"]
           args:
             - |
